@@ -1,0 +1,14 @@
+{
+  "name": "BridgeStone.Simulation.Core",
+  "rootNamespace": "BridgeStone.Simulation.Core",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": true
+}
